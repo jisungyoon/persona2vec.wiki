@@ -15,5 +15,5 @@ Same test, train split and use 4 cores
 
 Experiment | Elapsed time | ROC_AUC 
 ------------ | -------------| ------
-soc-epinions on splitter | 1m 54s|0.902
-soc-epinions on persona2vec| 35m 52s|0.901 +- 0.0003
+soc-epinions on splitter | 35m 52s|0.902
+soc-epinions on persona2vec| 1m 54s|0.901 +- 0.0003
