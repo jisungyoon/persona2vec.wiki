@@ -26,6 +26,6 @@ DataSet | Persona2vec | Splitter | Splitter(reported)|
 ------- | -------------| ------|--------|
 ca-Hepth| 0.921|0.904|0.920|
 ca-AstroPh  | 0.9816 |0.9814|0.985|
-PPI of H.sapiens |0.8735|0.927|0.920|
+PPI of H.sapiens |0.8735|0.927|0.863|
 
 
