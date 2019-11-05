@@ -1,7 +1,7 @@
 Welcome to the persona2vec wiki!
 # data
 
-Basically, largest weakly connected component of the original network is used for task.
+Basically, the largest weakly connected component of the original network is used for the task.
 
 Name | Number of node | Number of edges
 ------------ | -------------| -------------
@@ -15,5 +15,17 @@ Same test, train split and use 4 cores
 
 Experiment | Elapsed time | ROC_AUC 
 ------------ | -------------| ------
-soc-epinions on splitter | 35m 52s|0.902
-soc-epinions on persona2vec| 1m 54s|0.901 +- 0.0003
+ca-HepTh  on splitter | 35m 52s|0.902
+ca-HepTh  on persona2vec| 1m 54s|0.901 +- 0.0003
+
+
+
+# ROC_AUCS results
+
+DataSet | Persona2vec | Splitter | Splitter(reported)|
+------- | -------------| ------|--------|
+ca-Hepth| 0.921|0.904|0.920|
+ca-AstroPh  | 0.9816 |0.9814|0.985|
+PPI of H.sapiens |0.8735|0.927|0.920|
+
+
