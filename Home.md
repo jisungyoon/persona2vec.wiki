@@ -15,8 +15,8 @@ Same test, train split and use 4 cores
 
 Experiment | Elapsed time | ROC_AUC 
 ------------ | -------------| ------
-ca-HepTh  on splitter | 35m 52s|0.902
-ca-HepTh  on persona2vec| 1m 54s|0.901 +- 0.0003
+ca-HepTh  on splitter | 35m 52s|0.904
+ca-HepTh  on persona2vec| 1m 18s|0.927
 
 
 
@@ -24,8 +24,8 @@ ca-HepTh  on persona2vec| 1m 54s|0.901 +- 0.0003
 
 DataSet | Persona2vec | Splitter | Splitter(reported)|
 ------- | -------------| ------|--------|
-ca-Hepth| 0.921|0.904|0.920|
-ca-AstroPh  | 0.9816 |0.9814|0.985|
+ca-Hepth| **0.927**|0.904|0.920|
+ca-AstroPh  | **0.9816** |0.9814|0.985|
 PPI of H.sapiens |0.8735|0.927|0.863|
 
 
